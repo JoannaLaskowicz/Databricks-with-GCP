@@ -1,6 +1,8 @@
 ﻿DATABRICKS  |  GOOGLE CLOUD PLATFORM
 
 Databricks & GCP Project
+<img width="1859" height="846" alt="Architektura projektu_ przepływ danych" src="https://github.com/user-attachments/assets/b5b839c7-ab9c-49ab-918d-5b7d62291ded" />
+
 
 Auto Loader  |  Structured Streaming  |  Workflow Orchestration
 
